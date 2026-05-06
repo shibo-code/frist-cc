@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git --version)",
+      "Bash(git config *)",
+      "Bash(ssh-keygen *)",
+      "Bash(ssh *)",
+      "Bash(gh auth *)",
+      "Bash(git remote *)",
+      "Bash(git add *)"
+    ]
+  }
+}
